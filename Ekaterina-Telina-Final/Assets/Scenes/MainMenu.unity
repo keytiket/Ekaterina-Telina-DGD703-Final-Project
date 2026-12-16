@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 198056500}
   - component: {fileID: 198056499}
   - component: {fileID: 198056498}
+  - component: {fileID: 198056501}
   m_Layer: 5
   m_Name: SettingsButton
   m_TagString: Untagged
@@ -239,6 +240,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 198056496}
   m_CullTransparentMesh: 1
+--- !u!114 &198056501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 198056496}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60eee90b17882a046b2b75bf3340ba99, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonPunch
 --- !u!1 &222122384
 GameObject:
   m_ObjectHideFlags: 0
@@ -574,6 +587,7 @@ GameObject:
   - component: {fileID: 621153315}
   - component: {fileID: 621153314}
   - component: {fileID: 621153313}
+  - component: {fileID: 621153316}
   m_Layer: 5
   m_Name: QuitButton
   m_TagString: Untagged
@@ -682,6 +696,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 621153311}
   m_CullTransparentMesh: 1
+--- !u!114 &621153316
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 621153311}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60eee90b17882a046b2b75bf3340ba99, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonPunch
 --- !u!1 &1123405160
 GameObject:
   m_ObjectHideFlags: 0
@@ -831,6 +857,7 @@ GameObject:
   - component: {fileID: 1308596496}
   - component: {fileID: 1308596495}
   - component: {fileID: 1308596494}
+  - component: {fileID: 1308596497}
   m_Layer: 5
   m_Name: PlayButton
   m_TagString: Untagged
@@ -939,6 +966,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1308596492}
   m_CullTransparentMesh: 1
+--- !u!114 &1308596497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1308596492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60eee90b17882a046b2b75bf3340ba99, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonPunch
 --- !u!1 &1349407169
 GameObject:
   m_ObjectHideFlags: 0
