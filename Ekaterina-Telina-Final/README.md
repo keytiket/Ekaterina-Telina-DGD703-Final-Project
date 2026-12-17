@@ -12,7 +12,7 @@ Name: \[Ekaterina Telina] · Student No: \[2504040205] · GitHub: \[keytiket]
 
 Unity version: 6000.3.11f1
 
-Figma board: \[link]
+Figma board: \ https://www.figma.com/design/OxXwrS8JP5Ozk6ZaH2NQEO/Untitled?node-id=0-1&t=ERsEgMQRRDyHdpS9-1
 
 
 
