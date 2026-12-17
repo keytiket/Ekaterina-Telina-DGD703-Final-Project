@@ -12,7 +12,6 @@ public class SettingsMenu : MonoBehaviour
     public Slider volumeSlider;
     public Toggle musicToggle;
     public TMP_Dropdown qualityDropdown;
-    public AudioSource music;
 
     void Start()
     {
@@ -23,13 +22,18 @@ public class SettingsMenu : MonoBehaviour
         volumeSlider.value = AudioListener.volume;
         volumeSlider.onValueChanged.AddListener(v => AudioListener.volume = v);
 
-        musicToggle.isOn = !music.mute;
-        musicToggle.onValueChanged.AddListener(on => music.mute = !on);
+        musicToggle.isOn = !MusicPlayer.Source.mute;
+        musicToggle.onValueChanged.AddListener(on => MusicPlayer.Source.mute = !on);
 
+        QualitySettings.SetQualityLevel(PlayerPrefs.GetInt("Quality", QualitySettings.GetQualityLevel()));
         qualityDropdown.ClearOptions();
         qualityDropdown.AddOptions(new List<string>(QualitySettings.names));
         qualityDropdown.value = QualitySettings.GetQualityLevel();
-        qualityDropdown.onValueChanged.AddListener(QualitySettings.SetQualityLevel);
+        qualityDropdown.onValueChanged.AddListener(i =>
+        {
+            QualitySettings.SetQualityLevel(i);
+            PlayerPrefs.SetInt("Quality", i);
+        });
     }
 
     void Open()
